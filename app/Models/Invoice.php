@@ -26,6 +26,11 @@ class Invoice extends Model
         'total_amount',
     ];
 
+    protected $attributes = [
+        'status' => 'draft',
+        'total_amount' => 0,
+    ];
+
     protected $casts = [
         'issue_date' => 'date',
         'due_date' => 'date',
