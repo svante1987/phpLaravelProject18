@@ -1,5 +1,34 @@
 # Projektplan: Mini-Affärssystem API
 
+> **KONTEXT FÖR CLAUDE (läs detta först vid ny session)**
+>
+> Detta är ett Laravel 12 REST API-projekt skapat som demo för en jobbansökan till Våning 18 (Backendutvecklare).
+>
+> **Projektstatus:** ✅ KOMPLETT - Alla kärnfunktioner implementerade och testade
+>
+> **Sökväg:** `C:\Users\svant\source\repos\phpLaravelProject18`
+>
+> **Teknisk stack:** PHP 8.3, Laravel 12, MySQL 8.4, Sanctum, Laragon
+>
+> **Viktiga filer:**
+> - `routes/api.php` - API routes
+> - `app/Http/Controllers/Api/` - Controllers
+> - `app/Models/` - Eloquent modeller (Customer, Contract, Invoice, InvoiceItem)
+> - `database/migrations/` - Databasschema
+> - `tests/Feature/CustomerApiTest.php` - 8 tester (alla godkända)
+> - `.github/workflows/ci.yml` - CI/CD pipeline
+>
+> **Kommandon:**
+> - Starta server: `php artisan serve`
+> - Kör tester: `php artisan test`
+> - Kör migrations: `php artisan migrate`
+>
+> **Testanvändare:** admin@example.com / password
+>
+> **Git:** Initial commit gjord, redo att pushas till GitHub
+
+---
+
 ## Projektöversikt
 Ett demo-projekt som visar backend-kompetenser för tjänsten som Backendutvecklare på Våning 18. Projektet är ett förenklat affärssystem med REST API som hanterar kunder, avtal och fakturering.
 
