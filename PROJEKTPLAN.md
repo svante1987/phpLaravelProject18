@@ -11,21 +11,36 @@
 > **Teknisk stack:** PHP 8.3, Laravel 12, MySQL 8.4, Sanctum, Laragon
 >
 > **Viktiga filer:**
-> - `routes/api.php` - API routes
-> - `app/Http/Controllers/Api/` - Controllers
-> - `app/Models/` - Eloquent modeller (Customer, Contract, Invoice, InvoiceItem)
-> - `database/migrations/` - Databasschema
-> - `tests/Feature/CustomerApiTest.php` - 8 tester (alla godkända)
-> - `.github/workflows/ci.yml` - CI/CD pipeline
+> - `routes/api.php` - 20 API endpoints
+> - `app/Http/Controllers/Api/` - AuthController, CustomerController, ContractController, InvoiceController
+> - `app/Models/` - User, Customer, Contract, Invoice, InvoiceItem (med enums och relationer)
+> - `app/Jobs/SendInvoiceNotification.php` - Queue job för faktura-utskick
+> - `database/migrations/` - Komplett databasschema med FK och index
+> - `.github/workflows/ci.yml` - CI/CD pipeline med tester och kodkvalitet
+>
+> **Tester (46 st, alla godkända):**
+> - `tests/Feature/AuthApiTest.php` - 10 tester (register, login, logout, profil)
+> - `tests/Feature/CustomerApiTest.php` - 8 tester (CRUD, validering)
+> - `tests/Feature/ContractApiTest.php` - 11 tester (CRUD, filtrering, validering)
+> - `tests/Feature/InvoiceApiTest.php` - 15 tester (CRUD, items, send, beräkning)
 >
 > **Kommandon:**
 > - Starta server: `php artisan serve`
-> - Kör tester: `php artisan test`
+> - Kör tester: `php artisan test` (46 tester, 156 assertions)
 > - Kör migrations: `php artisan migrate`
+> - Queue worker: `php artisan queue:work`
 >
-> **Testanvändare:** admin@example.com / password
+> **Testanvändare:** admin@example.com / password (eller user@example.com / password)
 >
-> **Git:** Initial commit gjord, redo att pushas till GitHub
+> **Git commits:**
+> - `8eefccd` Add comprehensive API tests for all endpoints
+> - `8b9bd70` Add Claude context section and Sanctum migration
+> - `a261042` Initial commit: Mini-Affärssystem REST API
+>
+> **Nästa steg (valfritt):**
+> - Pusha till GitHub
+> - Lägg till Postman collection
+> - Eventuellt React-frontend (meriterande enligt annons)
 
 ---
 
